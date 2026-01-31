@@ -19,7 +19,7 @@ align-items: center;
 }
 .menu-items:hover{
     transition: all 1s;
-    color: rgb(164, 29, 29);
+    color: blue;
 }
 .menu-item{
 display: flex;
